@@ -1,26 +1,26 @@
 brand,series,model,type,suitable_genres,price_tier,frequency_response,sensitivity,impedance,driver_size
-Sennheiser,HD 800 Series,HD 800 S,开放式头戴,classical,jazz,acoustic,高端,4-51000 Hz,102 dB,300 Ω,56 mm
-Sennheiser,MOMENTUM Series,MOMENTUM 4 Wireless,无线降噪头戴,pop,electronic,hiphop,高端,6-22000 Hz,106 dB,47 Ω,42 mm
-Sennheiser,IE Series,IE 600,入耳式监听,rock,vocal,live,高端,4-46500 Hz,118 dB,16 Ω,7 mm
-Sony,WH-1000XM series,WH-1000XM5,无线降噪头戴,electronic,pop,hiphop,高端,4-40000 Hz,104.5 dB,47 Ω,30 mm
-Sony,MDR-1AM2 series,MDR-1AM2,封闭式头戴,pop,jpop,acoustic,中端,3-100000 Hz,100 dB,16 Ω,40 mm
-Bose,QuietComfort Series,QuietComfort Ultra,无线降噪头戴,pop,acoustic,classical,高端,20-20000 Hz,100 dB,32 Ω,40 mm
-Bose,SoundLink Series,SoundLink Flex,便携蓝牙音箱,pop,electronic,party,中端,20-20000 Hz,90 dB,N/A,N/A
-Bose,Sport Earbuds series,Sport Earbuds,运动耳塞,electronic,fitness,pop,中端,20-20000 Hz,100 dB,16 Ω,10 mm
-Apple,AirPods Series,AirPods Pro (2nd gen),真无线降噪,pop,electronic,podcast,高端,20-20000 Hz,100 dB,N/A,11 mm
-Apple,Beats Studio Series,Beats Studio Pro,无线降噪头戴,hiphop,electronic,pop,高端,20-20000 Hz,105 dB,32 Ω,40 mm
-Apple,Beats Fit Pro,Beats Fit Pro,运动真无线,fitness,pop,electronic,中端,20-20000 Hz,100 dB,N/A,9.5 mm
-Audio-Technica,ATH-M series,ATH-M50x,封闭式监听,rock,electronic,monitoring,中端,15-28000 Hz,99 dB,38 Ω,45 mm
-Audio-Technica,ATH-AD/ATH-A series,ATH-AD2000X,开放式空气动圈,vocal,acoustic,jpop,高端,5-45000 Hz,100 dB,40 Ω,53 mm
-Audio-Technica,ATH-LS/ATH-EW series,ATH-L5000,旗舰级封闭式,classical,jazz,acoustic,旗舰,5-50000 Hz,102 dB,48 Ω,58 mm
-Beyerdynamic,DT series,DT 1990 Pro,开放式专业,classical,jazz,monitoring,高端,5-40000 Hz,102 dB,250 Ω,45 mm
-Beyerdynamic,T Series,T1 (3rd Gen),旗舰开放式,classical,orchestral,acoustic,旗舰,5-50000 Hz,100 dB,32 Ω,45 mm
-Beyerdynamic,The Xelento series,Xelento Remote,旗舰入耳式,pop,vocal,portable,旗舰,8-48000 Hz,110 dB,16 Ω,7 mm
-AKG,K Series,K812 Pro,开放式参考级,classical,orchestral,monitoring,旗舰,8-54000 Hz,110 dB,36 Ω,53 mm
-AKG,K Series,K701,开放式参考级,acoustic,newage,instrumental,高端,10-39800 Hz,105 dB,62 Ω,45 mm
-AKG,K Series,K240 Studio,半开放式监听,rock,pop,monitoring,入门,15-25000 Hz,104 dB,55 Ω,30 mm
-AKG,N Series,N700NC M2,无线降噪,pop,jazz,commute,中端,10-20000 Hz,96 dB,32 Ω,40 mm
-AKG,Y Series,Y600NC,无线便携,pop,electronic,daily,中端,10-20000 Hz,94 dB,32 Ω,40 mm
-JBL,TUNE Series,TUNE 770NC,无线降噪,electronic,pop,hiphop,中端,20-20000 Hz,100 dB,32 Ω,40 mm
-JBL,Live/Tour series,Live Pro 2,真无线降噪,pop,hiphop,commute,中端,20-20000 Hz,95 dB,16 Ω,11 mm
-JBL,Quantum series,Quantum ONE,游戏耳机,electronic,gaming,movie,高端,20-40000 Hz,109 dB,32 Ω,50 mm
+Sennheiser,HD 800 Series,HD 800 S,Open-back Over-ear,classical,jazz,acoustic,Premium,4-51000 Hz,102 dB,300 Ω,56 mm
+Sennheiser,MOMENTUM Series,MOMENTUM 4 Wireless,Wireless Noise-cancelling Over-ear,pop,electronic,hiphop,Premium,6-22000 Hz,106 dB,47 Ω,42 mm
+Sennheiser,IE Series,IE 600,In-ear Monitor,rock,vocal,live,Premium,4-46500 Hz,118 dB,16 Ω,7 mm
+Sony,WH-1000XM series,WH-1000XM5,Wireless Noise-cancelling Over-ear,electronic,pop,hiphop,Premium,4-40000 Hz,104.5 dB,47 Ω,30 mm
+Sony,MDR-1AM2 series,MDR-1AM2,Closed-back Over-ear,pop,jpop,acoustic,Mid-range,3-100000 Hz,100 dB,16 Ω,40 mm
+Bose,QuietComfort Series,QuietComfort Ultra,Wireless Noise-cancelling Over-ear,pop,acoustic,classical,Premium,20-20000 Hz,100 dB,32 Ω,40 mm
+Bose,SoundLink Series,SoundLink Flex,Portable Bluetooth Speaker,pop,electronic,party,Mid-range,20-20000 Hz,90 dB,N/A,N/A
+Bose,Sport Earbuds series,Sport Earbuds,Sports Earbuds,electronic,fitness,pop,Mid-range,20-20000 Hz,100 dB,16 Ω,10 mm
+Apple,AirPods Series,AirPods Pro (2nd gen),True Wireless Noise-cancelling,pop,electronic,podcast,Premium,20-20000 Hz,100 dB,N/A,11 mm
+Apple,Beats Studio Series,Beats Studio Pro,Wireless Noise-cancelling Over-ear,hiphop,electronic,pop,Premium,20-20000 Hz,105 dB,32 Ω,40 mm
+Apple,Beats Fit Pro,Beats Fit Pro,Sports True Wireless,fitness,pop,electronic,Mid-range,20-20000 Hz,100 dB,N/A,9.5 mm
+Audio-Technica,ATH-M series,ATH-M50x,Closed-back Monitor,rock,electronic,monitoring,Mid-range,15-28000 Hz,99 dB,38 Ω,45 mm
+Audio-Technica,ATH-AD/ATH-A series,ATH-AD2000X,Open-back Air Dynamic,vocal,acoustic,jpop,Premium,5-45000 Hz,100 dB,40 Ω,53 mm
+Audio-Technica,ATH-LS/ATH-EW series,ATH-L5000,Flagship Closed-back,classical,jazz,acoustic,Flagship,5-50000 Hz,102 dB,48 Ω,58 mm
+Beyerdynamic,DT series,DT 1990 Pro,Open-back Professional,classical,jazz,monitoring,Premium,5-40000 Hz,102 dB,250 Ω,45 mm
+Beyerdynamic,T Series,T1 (3rd Gen),Flagship Open-back,classical,orchestral,acoustic,Flagship,5-50000 Hz,100 dB,32 Ω,45 mm
+Beyerdynamic,The Xelento series,Xelento Remote,Flagship In-ear,pop,vocal,portable,Flagship,8-48000 Hz,110 dB,16 Ω,7 mm
+AKG,K Series,K812 Pro,Open-back Reference,classical,orchestral,monitoring,Flagship,8-54000 Hz,110 dB,36 Ω,53 mm
+AKG,K Series,K701,Open-back Reference,acoustic,newage,instrumental,Premium,10-39800 Hz,105 dB,62 Ω,45 mm
+AKG,K Series,K240 Studio,Semi-open Monitor,rock,pop,monitoring,Entry-level,15-25000 Hz,104 dB,55 Ω,30 mm
+AKG,N Series,N700NC M2,Wireless Noise-cancelling,pop,jazz,commute,Mid-range,10-20000 Hz,96 dB,32 Ω,40 mm
+AKG,Y Series,Y600NC,Wireless Portable,pop,electronic,daily,Mid-range,10-20000 Hz,94 dB,32 Ω,40 mm
+JBL,TUNE Series,TUNE 770NC,Wireless Noise-cancelling,electronic,pop,hiphop,Mid-range,20-20000 Hz,100 dB,32 Ω,40 mm
+JBL,Live/Tour series,Live Pro 2,True Wireless Noise-cancelling,pop,hiphop,commute,Mid-range,20-20000 Hz,95 dB,16 Ω,11 mm
+JBL,Quantum series,Quantum ONE,Gaming Headset,electronic,gaming,movie,Premium,20-40000 Hz,109 dB,32 Ω,50 mm

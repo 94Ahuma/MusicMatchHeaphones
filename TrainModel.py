@@ -29,7 +29,7 @@ class MusicHeadphoneTrainer:
         for encoding in encodings:
             try:
                 df = pd.read_csv(csv_path, encoding=encoding)
-                print(f"✓ Successfully loaded with encoding: {encoding}")
+                print(f"Successfully loaded with encoding: {encoding}")
                 print(f"Data shape: {df.shape}")
                 print(f"Columns: {df.columns.tolist()}")
                 print("\nFirst few rows:")
